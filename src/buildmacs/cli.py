@@ -61,6 +61,7 @@ def main(argv: list[str] | None = None) -> None:
         "--dl-jobs",
         type=int,
         default=4,
+        metavar="JOBS",
         help="parallel tarball download limit (default: 4)",
     )
 
